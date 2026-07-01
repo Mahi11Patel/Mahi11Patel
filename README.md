@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=220&section=header&text=Hi%20There,%20I'm%20Mahi%20Patel%20👋&fontSize=36&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Full%20Stack%20%2F%20AI%20Builder%20%7C%20Competitive%20Programmer%20%7C%20Open%20Source%20Contributor&descAlignY=55&descSize=16" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=220&section=header&text=Hi%20There,%20I'm%20Mahi%20Patel%20👋&fontSize=36&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Full%20Stack%20Developer%20%7C%20AI%20Researcher%20%7C%20Open%20Source%20Contributor&descAlignY=55&descSize=16" width="100%"/>
 
 <a href="https://github.com/Mahi11Patel">
   <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=26&duration=2500&pause=800&color=F72585&center=true&vCenter=true&repeat=true&width=600&height=50&lines=Learning.+Building.+Iterating.;Learning.+Building.+Iterating.;Learning.+Building.+Iterating." alt="Typing SVG" />
