@@ -8,9 +8,6 @@
 
 <br/>
 
-<img src="https://media.giphy.com/media/M9gbBd9nbDrOTu1Mqx/giphy.gif" width="280"/>
-
-<br/>
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=6,11,20&height=3&width=800" width="60%"/>
 
@@ -35,9 +32,8 @@
 - 🎓 B.Tech Computer Science & Engineering @ Nirma University, Ahmedabad — **CGPA 9.42**, expected 2028
 - 🏗 Design **distributed, event-driven systems** — microservices, REST APIs, concurrency & async I/O, built for horizontal scalability
 - 🤖 Build **AI/ML systems**: RAG pipelines, LLM agent orchestration, vector embeddings, Vertex AI, ChromaDB
-- 🌱 Open-source contributor at **GSSoC 2026** — 20+ Vitest tests written, 8+ PRs merged with 100% DCO compliance, **775+ points**
+- 🌱 Open-source contributor at **GSSoC 2026** — 20+ Vitest tests written, 8+ PRs merged with 100% DCO compliance, **2000+ points(Top 4%)**
 - 🏛 Executive Committee Member, **Computer Society of India (CSI)**, Nirma University
-- 🎯 Currently applying to **Google Summer Internship 2027** & **Amazon ML Summer School 2026**
 - 📫 Open to collaborating on AI/LLM, distributed systems, and open-source projects
 
 <br/>
